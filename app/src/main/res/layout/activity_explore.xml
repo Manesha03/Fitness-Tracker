@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@android:color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Explore">
+
+    <!-- Scrollable Content -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollContent"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:scrollbars="vertical"
+        android:scrollbarStyle="outsideOverlay"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/bottomBar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Title -->
+            <TextView
+                android:id="@+id/textView41"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:fontFamily="sans-serif-black"
+                android:text="Explore"
+                android:textSize="34sp" />
+
+            <!-- Search Bar -->
+            <SearchView
+                android:id="@+id/searchView"
+                android:layout_width="match_parent"
+                android:layout_height="41dp"
+                android:layout_marginHorizontal="16dp"
+                android:background="#AFE0DFDF" />
+
+            <!-- Banner -->
+            <ImageView
+                android:id="@+id/imageView60"
+                android:layout_width="match_parent"
+                android:layout_height="195dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginHorizontal="16dp"
+                android:scaleType="centerCrop"
+                app:srcCompat="@drawable/coach" />
+
+            <!-- Workouts -->
+            <TextView
+                android:id="@+id/textView52"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="16dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="Workouts"
+                android:textSize="18sp" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="true"
+                android:scrollbars="horizontal"
+                android:scrollbarStyle="outsideOverlay">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/imageView62"
+                        android:layout_width="220dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="8dp"
+                        android:scaleType="centerCrop"
+                        app:srcCompat="@drawable/w1" />
+
+                    <ImageView
+                        android:id="@+id/imageView65"
+                        android:layout_width="220dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="8dp"
+                        android:scaleType="centerCrop"
+                        app:srcCompat="@drawable/w3" />
+
+                    <ImageView
+                        android:id="@+id/imageView71"
+                        android:layout_width="220dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="8dp"
+                        android:scaleType="centerCrop"
+                        app:srcCompat="@drawable/w4" />
+
+                    <ImageView
+                        android:id="@+id/imageView72"
+                        android:layout_width="220dp"
+                        android:layout_height="140dp"
+                        android:layout_margin="8dp"
+                        android:scaleType="centerCrop"
+                        app:srcCompat="@drawable/w2" />
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <!-- Activities -->
+            <TextView
+                android:id="@+id/textView50"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="24dp"
+                android:fontFamily="sans-serif-medium"
+                android:text="Activities"
+                android:textSize="18sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginHorizontal="16dp">
+
+                <ImageView
+                    android:id="@+id/activity1"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:layout_marginTop="8dp"
+                    android:scaleType="centerCrop"
+                    app:srcCompat="@drawable/a1" />
+
+                <ImageView
+                    android:id="@+id/activity2"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:layout_marginTop="8dp"
+                    android:scaleType="centerCrop"
+                    app:srcCompat="@drawable/a2" />
+
+                <ImageView
+                    android:id="@+id/activity3"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:layout_marginTop="8dp"
+                    android:scaleType="centerCrop"
+                    app:srcCompat="@drawable/a3" />
+
+                <ImageView
+                    android:id="@+id/activity4"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:layout_marginTop="8dp"
+                    android:scaleType="centerCrop"
+                    app:srcCompat="@drawable/a4" />
+
+                <ImageView
+                    android:id="@+id/activity5"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:layout_marginTop="8dp"
+                    android:scaleType="centerCrop"
+                    app:srcCompat="@drawable/a5" />
+
+                <ImageView
+                    android:id="@+id/activity6"
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:layout_marginTop="8dp"
+                    android:scaleType="centerCrop"
+                    app:srcCompat="@drawable/a6" />
+
+
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Fixed Bottom Navigation -->
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#DDB6FD"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageView
+            android:id="@+id/imageView73"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            app:srcCompat="@drawable/calender" />
+
+        <ImageView
+            android:id="@+id/imageView74"
+            android:layout_width="93dp"
+            android:layout_height="26dp"
+            android:layout_weight="1"
+            app:srcCompat="@drawable/explore2" />
+
+        <ImageView
+            android:id="@+id/imageView75"
+            android:layout_width="77dp"
+            android:layout_height="33dp"
+            android:layout_weight="1"
+            app:srcCompat="@drawable/chat1" />
+
+        <ImageView
+            android:id="@+id/imageView76"
+            android:layout_width="63dp"
+            android:layout_height="35dp"
+            android:layout_weight="1"
+            app:srcCompat="@drawable/profile" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context=".Challenge">
+
+  <!-- Gradient Background (Drawable Resource) -->
+  <!-- Note: Create a drawable resource file `res/drawable/gradient_background.xml` with the following content:
+  <shape xmlns:android="http://schemas.android.com/apk/res/android">
+      <gradient
+          android:startColor="#DDB6FD"
+          android:endColor="#F3E5F5"
+          android:angle="135" />
+  </shape>
+  -->
+
+  <!-- Back Arrow -->
+  <ImageView
+      android:id="@+id/back_arrow3"
+      android:layout_width="32dp"
+      android:layout_height="32dp"
+      android:layout_marginStart="16dp"
+      android:layout_marginTop="16dp"
+      android:background="?attr/selectableItemBackgroundBorderless"
+      android:clickable="true"
+      android:contentDescription="@string/back"
+      android:focusable="true"
+      android:src="@drawable/back"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:tint="#000000" />
+
+  <!-- Title -->
+  <TextView
+      android:id="@+id/titleChallenges"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="16dp"
+      android:fontFamily="sans-serif-black"
+      android:text="Your Challenges"
+      android:textColor="#000000"
+      android:textSize="28sp"
+      android:textStyle="bold"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/back_arrow3" />
+
+  <!-- SearchView -->
+  <SearchView
+      android:id="@+id/searchView"
+      android:layout_width="0dp"
+      android:layout_height="40dp"
+      android:layout_marginStart="16dp"
+      android:layout_marginTop="16dp"
+      android:layout_marginEnd="16dp"
+      android:background="@drawable/rounded_search_bg"
+      android:queryHint="Search challenges..."
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/titleChallenges" />
+
+  <!-- Rounded Search Background (Drawable Resource) -->
+  <!-- Note: Create a drawable resource file `res/drawable/rounded_search_bg.xml` with:
+  <shape xmlns:android="http://schemas.android.com/apk/res/android">
+      <solid android:color="#F5F5F5" />
+      <corners android:radius="20dp" />
+      <padding android:left="10dp" android:right="10dp" />
+  </shape>
+  -->
+
+  <!-- Challenge Card 1 -->
+  <androidx.cardview.widget.CardView
+      android:id="@+id/card1"
+      android:layout_width="0dp"
+      android:layout_height="100dp"
+      android:layout_marginStart="16dp"
+      android:layout_marginTop="16dp"
+      android:layout_marginEnd="16dp"
+      app:cardBackgroundColor="#DDB6FD"
+      app:cardCornerRadius="12dp"
+      app:cardElevation="4dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/searchView">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp">
+
+      <ImageView
+          android:id="@+id/imageView"
+          android:layout_width="80dp"
+          android:layout_height="80dp"
+          android:scaleType="centerCrop"
+          app:srcCompat="@drawable/a1"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+
+      <TextView
+          android:id="@+id/textView3"
+          android:layout_width="0dp"
+          android:layout_height="wrap_content"
+          android:layout_marginStart="8dp"
+          android:layout_marginEnd="8dp"
+          android:fontFamily="sans-serif-medium"
+          android:text="Walk 30 min a day for a month"
+          android:textColor="#000000"
+          android:textSize="16sp"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toStartOf="@id/checkBox"
+          app:layout_constraintStart_toEndOf="@id/imageView"
+          app:layout_constraintTop_toTopOf="parent" />
+
+      <CheckBox
+          android:id="@+id/checkBox"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+  </androidx.cardview.widget.CardView>
+
+  <!-- Challenge Card 2 -->
+  <androidx.cardview.widget.CardView
+      android:id="@+id/card2"
+      android:layout_width="0dp"
+      android:layout_height="100dp"
+      android:layout_marginStart="16dp"
+      android:layout_marginTop="16dp"
+      android:layout_marginEnd="16dp"
+      app:cardBackgroundColor="#DDB6FD"
+      app:cardCornerRadius="12dp"
+      app:cardElevation="4dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/card1">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp">
+
+      <ImageView
+          android:id="@+id/imageView8"
+          android:layout_width="80dp"
+          android:layout_height="80dp"
+          android:scaleType="centerCrop"
+          app:srcCompat="@drawable/a2"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+
+      <TextView
+          android:id="@+id/textView4"
+          android:layout_width="0dp"
+          android:layout_height="wrap_content"
+          android:layout_marginStart="8dp"
+          android:layout_marginEnd="8dp"
+          android:fontFamily="sans-serif-medium"
+          android:text="Double squat jump forward"
+          android:textColor="#000000"
+          android:textSize="16sp"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toStartOf="@id/checkBox2"
+          app:layout_constraintStart_toEndOf="@id/imageView8"
+          app:layout_constraintTop_toTopOf="parent" />
+
+      <CheckBox
+          android:id="@+id/checkBox2"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+  </androidx.cardview.widget.CardView>
+
+  <!-- Challenge Card 3 -->
+  <androidx.cardview.widget.CardView
+      android:id="@+id/card3"
+      android:layout_width="0dp"
+      android:layout_height="100dp"
+      android:layout_marginStart="16dp"
+      android:layout_marginTop="16dp"
+      android:layout_marginEnd="16dp"
+      app:cardBackgroundColor="#DDB6FD"
+      app:cardCornerRadius="12dp"
+      app:cardElevation="4dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/card2">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp">
+
+      <ImageView
+          android:id="@+id/imageView10"
+          android:layout_width="80dp"
+          android:layout_height="80dp"
+          android:scaleType="centerCrop"
+          app:srcCompat="@drawable/a6"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+
+      <TextView
+          android:id="@+id/textView8"
+          android:layout_width="0dp"
+          android:layout_height="wrap_content"
+          android:layout_marginStart="8dp"
+          android:layout_marginEnd="8dp"
+          android:fontFamily="sans-serif-medium"
+          android:text="Cycling challenge"
+          android:textColor="#000000"
+          android:textSize="16sp"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toStartOf="@id/checkBox3"
+          app:layout_constraintStart_toEndOf="@id/imageView10"
+          app:layout_constraintTop_toTopOf="parent" />
+
+      <CheckBox
+          android:id="@+id/checkBox3"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+  </androidx.cardview.widget.CardView>
+
+  <!-- Challenge Card 4 -->
+  <androidx.cardview.widget.CardView
+      android:id="@+id/card4"
+      android:layout_width="0dp"
+      android:layout_height="100dp"
+      android:layout_marginStart="16dp"
+      android:layout_marginTop="16dp"
+      android:layout_marginEnd="16dp"
+      app:cardBackgroundColor="#DDB6FD"
+      app:cardCornerRadius="12dp"
+      app:cardElevation="4dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/card3">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp">
+
+      <ImageView
+          android:id="@+id/imageView7"
+          android:layout_width="80dp"
+          android:layout_height="80dp"
+          android:scaleType="centerCrop"
+          app:srcCompat="@drawable/a7"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+
+      <TextView
+          android:id="@+id/textView10"
+          android:layout_width="0dp"
+          android:layout_height="wrap_content"
+          android:layout_marginStart="8dp"
+          android:layout_marginEnd="8dp"
+          android:fontFamily="sans-serif-medium"
+          android:text="Balance fit"
+          android:textColor="#000000"
+          android:textSize="16sp"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toStartOf="@id/checkBox4"
+          app:layout_constraintStart_toEndOf="@id/imageView7"
+          app:layout_constraintTop_toTopOf="parent" />
+
+      <CheckBox
+          android:id="@+id/checkBox4"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+  </androidx.cardview.widget.CardView>
+
+  <!-- Challenge Card 5 -->
+  <androidx.cardview.widget.CardView
+      android:id="@+id/card5"
+      android:layout_width="0dp"
+      android:layout_height="100dp"
+      android:layout_marginStart="16dp"
+      android:layout_marginTop="16dp"
+      android:layout_marginEnd="16dp"
+      android:layout_marginBottom="16dp"
+      app:cardBackgroundColor="#DDB6FD"
+      app:cardCornerRadius="12dp"
+      app:cardElevation="4dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/card4">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp">
+
+      <ImageView
+          android:id="@+id/imageView9"
+          android:layout_width="80dp"
+          android:layout_height="80dp"
+          android:scaleType="centerCrop"
+          app:srcCompat="@drawable/a5"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+
+      <TextView
+          android:id="@+id/textView12"
+          android:layout_width="0dp"
+          android:layout_height="wrap_content"
+          android:layout_marginStart="8dp"
+          android:layout_marginEnd="8dp"
+          android:fontFamily="sans-serif-medium"
+          android:text="Russian twist"
+          android:textColor="#000000"
+          android:textSize="16sp"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toStartOf="@id/checkBox5"
+          app:layout_constraintStart_toEndOf="@id/imageView9"
+          app:layout_constraintTop_toTopOf="parent" />
+
+      <CheckBox
+          android:id="@+id/checkBox5"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+  </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

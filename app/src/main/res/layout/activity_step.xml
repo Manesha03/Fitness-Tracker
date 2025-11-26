@@ -1,0 +1,821 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@android:color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Step">
+
+    <!-- Header Background -->
+    <View
+        android:id="@+id/header_bg"
+        android:layout_width="408dp"
+        android:layout_height="320dp"
+        android:background="@drawable/header_purple_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Back Arrow -->
+    <ImageView
+        android:id="@+id/back_arrow"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/back"
+        android:contentDescription="@string/back"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Edit Icon -->
+    <ImageView
+        android:id="@+id/edit_icon"
+        android:layout_width="41dp"
+        android:layout_height="32dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:src="@drawable/edit"
+        android:contentDescription="@string/edit_goal"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Steps Icon -->
+    <ImageView
+        android:id="@+id/steps_icon"
+        android:layout_width="144dp"
+        android:layout_height="124dp"
+        android:layout_marginTop="60dp"
+        android:background="@drawable/circle_purple"
+        android:contentDescription="@string/steps_icon"
+        android:src="@drawable/step"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/header_bg" />
+
+    <!-- Steps Title -->
+    <TextView
+        android:id="@+id/steps_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Steps"
+        android:textColor="@color/text_black"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/steps_icon" />
+
+    <!-- Steps Goal -->
+    <TextView
+        android:id="@+id/steps_goal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/_10_000_steps_per_day"
+        android:textColor="@color/text_black"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/steps_title" />
+
+    <!-- Description -->
+    <TextView
+        android:id="@+id/description"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="32dp"
+        android:gravity="center"
+        android:text="@string/steps_description"
+        android:textColor="#000000"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/steps_goal" />
+
+    <!-- Month Title -->
+    <TextView
+        android:id="@+id/month_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:fontFamily="@font/acme"
+        android:text="@string/august"
+        android:textColor="@color/text_black"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/description" />
+
+    <!-- Divider -->
+    <View
+        android:id="@+id/divider"
+        android:layout_width="0dp"
+        android:layout_height="3dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="12dp"
+        android:background="@color/black"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/month_title" />
+
+    <!-- Weekdays -->
+    <TextView
+        android:id="@+id/textView75"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="12dp"
+        android:fontFamily="@font/acme"
+        android:text="Mo"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/divider" />
+
+    <TextView
+        android:id="@+id/textView105"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="Tu"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/textView75"
+        app:layout_constraintTop_toTopOf="@id/textView75"
+        android:layout_marginStart="40dp" />
+
+    <TextView
+        android:id="@+id/textView106"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="We"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/textView105"
+        app:layout_constraintTop_toTopOf="@id/textView75"
+        android:layout_marginStart="40dp" />
+
+    <TextView
+        android:id="@+id/textView107"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="Th"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/textView106"
+        app:layout_constraintTop_toTopOf="@id/textView75"
+        android:layout_marginStart="40dp" />
+
+    <TextView
+        android:id="@+id/textView108"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="Fr"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/textView107"
+        app:layout_constraintTop_toTopOf="@id/textView75"
+        android:layout_marginStart="40dp" />
+
+    <TextView
+        android:id="@+id/textView109"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="Sa"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/textView108"
+        app:layout_constraintTop_toTopOf="@id/textView75"
+        android:layout_marginStart="40dp" />
+
+    <TextView
+        android:id="@+id/textView110"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="30dp"
+        android:fontFamily="@font/acme"
+        android:text="Su"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toEndOf="@id/textView109"
+        app:layout_constraintTop_toTopOf="@id/textView75" />
+
+    <!-- ROW 2: Dates 1–3 with Rings -->
+    <TextView
+        android:id="@+id/textView111"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="@string/_01"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView108"
+        app:layout_constraintTop_toBottomOf="@id/textView108"
+        android:layout_marginTop="12dp" />
+
+    <ImageView
+        android:id="@+id/imageView11"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView111"
+        app:layout_constraintTop_toBottomOf="@id/textView111"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView112"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="@string/_02"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView109"
+        app:layout_constraintTop_toBottomOf="@id/textView109"
+        android:layout_marginTop="12dp" />
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView112"
+        app:layout_constraintTop_toBottomOf="@id/textView112"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView113"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="@string/_03"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView110"
+        app:layout_constraintTop_toBottomOf="@id/textView110"
+        android:layout_marginTop="12dp" />
+
+    <ImageView
+        android:id="@+id/imageView19"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView113"
+        app:layout_constraintTop_toBottomOf="@id/textView113"
+        android:layout_marginTop="4dp" />
+
+    <!-- ROW 3: Dates 4–10 with Rings -->
+
+    <TextView
+        android:id="@+id/textView139"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:fontFamily="@font/acme"
+        android:text="@string/_04"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView75"
+        app:layout_constraintTop_toBottomOf="@id/imageView19" />
+
+    <ImageView
+        android:id="@+id/imageView34"
+        android:layout_width="35dp"
+        android:layout_height="23dp"
+        app:srcCompat="@drawable/ring2"
+        app:layout_constraintStart_toStartOf="@id/textView139"
+        app:layout_constraintTop_toBottomOf="@id/textView139"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView135"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="@string/_05"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView105"
+        app:layout_constraintTop_toBottomOf="@id/imageView19"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView27"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView135"
+        app:layout_constraintTop_toBottomOf="@id/textView135"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView131"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="06"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView106"
+        app:layout_constraintTop_toBottomOf="@id/imageView19"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView31"
+        android:layout_width="35dp"
+        android:layout_height="23dp"
+        app:srcCompat="@drawable/ring2"
+        app:layout_constraintStart_toStartOf="@id/textView131"
+        app:layout_constraintTop_toBottomOf="@id/textView131"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView126"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="07"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView107"
+        app:layout_constraintTop_toBottomOf="@id/imageView19"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView32"
+        android:layout_width="35dp"
+        android:layout_height="23dp"
+        app:srcCompat="@drawable/ring2"
+        app:layout_constraintStart_toStartOf="@id/textView126"
+        app:layout_constraintTop_toBottomOf="@id/textView126"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView114"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="08"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView108"
+        app:layout_constraintTop_toBottomOf="@id/imageView19"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView20"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView114"
+        app:layout_constraintTop_toBottomOf="@id/textView114"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView118"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="09"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView109"
+        app:layout_constraintTop_toBottomOf="@id/imageView19"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView40"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView118"
+        app:layout_constraintTop_toBottomOf="@id/textView118"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView119"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:fontFamily="@font/acme"
+        android:text="10"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView110"
+        app:layout_constraintTop_toBottomOf="@id/imageView19" />
+
+    <ImageView
+        android:id="@+id/imageView21"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView119"
+        app:layout_constraintTop_toBottomOf="@id/textView119"
+        android:layout_marginTop="4dp" />
+
+    <!-- ROW 4: Dates 11–17 with Rings -->
+    <TextView
+        android:id="@+id/textView140"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="11"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView75"
+        app:layout_constraintTop_toBottomOf="@id/imageView21"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView30"
+        android:layout_width="35dp"
+        android:layout_height="23dp"
+        app:srcCompat="@drawable/ring2"
+        app:layout_constraintStart_toStartOf="@id/textView140"
+        app:layout_constraintTop_toBottomOf="@id/textView140"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView136"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="12"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView105"
+        app:layout_constraintTop_toBottomOf="@id/imageView21"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView37"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView136"
+        app:layout_constraintTop_toBottomOf="@id/textView136"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView132"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="13"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView106"
+        app:layout_constraintTop_toBottomOf="@id/imageView21"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView23"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView132"
+        app:layout_constraintTop_toBottomOf="@id/textView132"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView127"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="14"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView107"
+        app:layout_constraintTop_toBottomOf="@id/imageView21"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView22"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView127"
+        app:layout_constraintTop_toBottomOf="@id/textView127"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView115"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="15"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView108"
+        app:layout_constraintTop_toBottomOf="@id/imageView21"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView39"
+        android:layout_width="35dp"
+        android:layout_height="23dp"
+        app:srcCompat="@drawable/ring2"
+        app:layout_constraintStart_toStartOf="@id/textView115"
+        app:layout_constraintTop_toBottomOf="@id/textView115"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView120"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="16"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView109"
+        app:layout_constraintTop_toBottomOf="@id/imageView21"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView21_new"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView120"
+        app:layout_constraintTop_toBottomOf="@id/textView120"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView121"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:fontFamily="@font/acme"
+        android:text="17"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView110"
+        app:layout_constraintTop_toBottomOf="@id/imageView21" />
+
+    <ImageView
+        android:id="@+id/imageView25"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView121"
+        app:layout_constraintTop_toBottomOf="@id/textView121"
+        android:layout_marginTop="4dp" />
+
+    <!-- ROW 5: Dates 18–24 with Rings -->
+    <TextView
+        android:id="@+id/textView141"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="18"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView75"
+        app:layout_constraintTop_toBottomOf="@id/imageView25"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView38"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView141"
+        app:layout_constraintTop_toBottomOf="@id/textView141"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView137"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="19"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView105"
+        app:layout_constraintTop_toBottomOf="@id/imageView25"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView24"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView137"
+        app:layout_constraintTop_toBottomOf="@id/textView137"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView133"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="20"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView106"
+        app:layout_constraintTop_toBottomOf="@id/imageView25"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView35"
+        android:layout_width="35dp"
+        android:layout_height="23dp"
+        app:srcCompat="@drawable/ring2"
+        app:layout_constraintStart_toStartOf="@id/textView133"
+        app:layout_constraintTop_toBottomOf="@id/textView133"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView128"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="21"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView107"
+        app:layout_constraintTop_toBottomOf="@id/imageView25"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView33"
+        android:layout_width="35dp"
+        android:layout_height="23dp"
+        app:srcCompat="@drawable/ring2"
+        app:layout_constraintStart_toStartOf="@id/textView128"
+        app:layout_constraintTop_toBottomOf="@id/textView128"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView116"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="22"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView108"
+        app:layout_constraintTop_toBottomOf="@id/imageView25"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView41"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView116"
+        app:layout_constraintTop_toBottomOf="@id/textView116"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView122"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="23"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView109"
+        app:layout_constraintTop_toBottomOf="@id/imageView25"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView42"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView122"
+        app:layout_constraintTop_toBottomOf="@id/textView122"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView123"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:fontFamily="@font/acme"
+        android:text="24"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView110"
+        app:layout_constraintTop_toBottomOf="@id/imageView25" />
+
+    <ImageView
+        android:id="@+id/imageView26"
+        android:layout_width="34dp"
+        android:layout_height="26dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView123"
+        app:layout_constraintTop_toBottomOf="@id/textView123"
+        android:layout_marginTop="4dp" />
+
+    <!-- ROW 6: Dates 25–31 with Rings -->
+    <TextView
+        android:id="@+id/textView142"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="25"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView75"
+        app:layout_constraintTop_toBottomOf="@id/imageView26"
+        android:layout_marginTop="24dp" />
+
+    <ImageView
+        android:id="@+id/imageView28"
+        android:layout_width="34dp"
+        android:layout_height="23dp"
+        app:srcCompat="@drawable/ring"
+        app:layout_constraintStart_toStartOf="@id/textView142"
+        app:layout_constraintTop_toBottomOf="@id/textView142"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textView138"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="26"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView105"
+        app:layout_constraintTop_toBottomOf="@id/imageView26"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/textView134"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="27"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView106"
+        app:layout_constraintTop_toBottomOf="@id/imageView26"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/textView129"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="28"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView107"
+        app:layout_constraintTop_toBottomOf="@id/imageView26"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/textView117"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="29"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView108"
+        app:layout_constraintTop_toBottomOf="@id/imageView26"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/textView124"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/acme"
+        android:text="30"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView109"
+        app:layout_constraintTop_toBottomOf="@id/imageView26"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/textView125"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:fontFamily="@font/acme"
+        android:text="31"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/textView110"
+        app:layout_constraintTop_toBottomOf="@id/imageView26" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

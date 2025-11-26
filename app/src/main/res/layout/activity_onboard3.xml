@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:background="@drawable/gradient_background_index"
+    tools:context=".Onboard3">
+
+    <!-- Top Image -->
+
+    <!-- Message -->
+
+    <!-- Indicators -->
+
+    <ImageView
+        android:id="@+id/onboardImage"
+        android:layout_width="538dp"
+        android:layout_height="442dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintBottom_toTopOf="@id/textMessage"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.503"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0"
+        app:srcCompat="@drawable/on3" />
+
+    <TextView
+        android:id="@+id/textMessage"
+        android:layout_width="353dp"
+        android:layout_height="172dp"
+        android:layout_marginBottom="16dp"
+        android:fontFamily="sans-serif-black"
+        android:gravity="center"
+        android:padding="24dp"
+        android:text="Let's do a workout and live healthy with us."
+        android:textColor="#020202"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toTopOf="@id/indicatorLayout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/indicatorLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        app:layout_constraintBottom_toTopOf="@id/btnNext"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="16dp">
+
+        <View
+            android:id="@+id/indicator1"
+            android:layout_width="30dp"
+            android:layout_height="6dp"
+            android:layout_margin="4dp"
+            android:background="@drawable/indicator_active"/>
+
+        <View
+            android:id="@+id/indicator2"
+            android:layout_width="30dp"
+            android:layout_height="6dp"
+            android:layout_margin="4dp"
+            android:background="@drawable/indicator_active"/>
+
+        <View
+            android:id="@+id/indicator3"
+            android:layout_width="30dp"
+            android:layout_height="6dp"
+            android:layout_margin="4dp"
+            android:background="@drawable/indicator_active"/>
+    </LinearLayout>
+
+    <!-- Next Button -->
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:text="Next"
+        android:background="@drawable/button_bg"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="32dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
